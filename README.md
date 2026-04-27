@@ -6,8 +6,8 @@ Este projeto foi criado para fins de estudo e demonstração de como o COBOL pod
 ---
 
 ## Estrutura do Projeto
-
-BancoCOBOL/
+```
+📂 BancoCOBOL/
 ├── src/              # Códigos fonte (.cob)
 │   ├── banco.cob
 │   ├── criar_conta.cob
@@ -21,7 +21,7 @@ BancoCOBOL/
 ├── DEPOSITO.dll      # Subprograma de depósito
 ├── SAQUE.dll         # Subprograma de saque
 └── CONSULTA.dll      # Subprograma de consulta
-
+```
 ---
 
 ## Funcionalidades
@@ -126,7 +126,8 @@ Estrutura modular e organizada para projetos COBOL.
 
 ## Demonstração
 Ao executar banco.exe, o menu principal é exibido:!
-[alt text](image.png)
+<img width="187" height="139" alt="image" src="https://github.com/user-attachments/assets/4c061ab8-0a35-449e-a834-284e48f462e5" />
+
 
 Exemplo de uso:
 Criar uma conta → digite 1, informe número, nome e saldo inicial.
