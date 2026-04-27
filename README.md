@@ -125,7 +125,8 @@ Estrutura modular e organizada para projetos COBOL.
 ---
 
 ## Demonstração
-Ao executar banco.exe, o menu principal é exibido:!
+Ao executar banco.exe, o menu principal é exibido:
+
 <img width="187" height="139" alt="image" src="https://github.com/user-attachments/assets/4c061ab8-0a35-449e-a834-284e48f462e5" />
 
 
